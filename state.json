@@ -1,15 +1,15 @@
 {
   "recentCategories": [
-    "fx_basics",
     "video_recap",
     "fx_basics",
     "market_news",
-    "video_recap"
+    "video_recap",
+    "video_announcement"
   ],
-  "lastVideoId": "OEQ4hnooacQ",
+  "lastVideoId": "lIp7mLvjOJk",
   "dailyPostCount": {
     "date": "2026-12-08",
-    "count": 0
+    "count": 1
   },
   "slotStats": {
     "10": {
@@ -64,18 +64,20 @@
     }
   },
   "recentFormats": [
-    "listicle",
     "story_lead",
     "surprising_fact",
     "direct_tip",
-    "listicle"
+    "listicle",
+    "surprising_fact"
   ],
   "todaysPlan": {
     "date": "2026-12-08",
     "slots": [
       780
     ],
-    "postedSlots": []
+    "postedSlots": [
+      780
+    ]
   },
   "pendingMetrics": [
     {
@@ -83,6 +85,12 @@
       "slot": 780,
       "format": "listicle",
       "postedAt": "2026-12-07T04:15:51.795Z"
+    },
+    {
+      "tweetId": "2130150697769611271",
+      "slot": 780,
+      "format": "surprising_fact",
+      "postedAt": "2026-12-08T04:01:17.464Z"
     }
   ],
   "fxTrendCache": {
