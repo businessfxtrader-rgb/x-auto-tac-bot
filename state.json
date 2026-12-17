@@ -1,15 +1,15 @@
 {
   "recentCategories": [
-    "market_news",
     "video_announcement",
     "market_news",
     "video_announcement",
-    "video_recap"
+    "video_recap",
+    "video_announcement"
   ],
-  "lastVideoId": "8CKCUozI0Fg",
+  "lastVideoId": "sue6xpZeQT4",
   "dailyPostCount": {
     "date": "2026-12-17",
-    "count": 0
+    "count": 1
   },
   "slotStats": {
     "10": {
@@ -29,8 +29,8 @@
       "totalImpressions": 1999
     },
     "unplanned": {
-      "trials": 24,
-      "totalImpressions": 2358
+      "trials": 25,
+      "totalImpressions": 2384
     }
   },
   "formatStats": {
@@ -39,8 +39,8 @@
       "totalImpressions": 1899
     },
     "listicle": {
-      "trials": 47,
-      "totalImpressions": 4749
+      "trials": 48,
+      "totalImpressions": 4775
     },
     "casual_chat": {
       "trials": 12,
@@ -64,11 +64,11 @@
     }
   },
   "recentFormats": [
-    "listicle",
     "surprising_fact",
     "casual_chat",
     "listicle",
-    "surprising_fact"
+    "surprising_fact",
+    "casual_chat"
   ],
   "todaysPlan": {
     "date": "2026-12-17",
@@ -79,16 +79,16 @@
   },
   "pendingMetrics": [
     {
-      "tweetId": "2133034702147887290",
-      "slot": "unplanned",
-      "format": "listicle",
-      "postedAt": "2026-12-16T03:01:17.653Z"
-    },
-    {
       "tweetId": "2133049764803469500",
       "slot": 780,
       "format": "surprising_fact",
       "postedAt": "2026-12-16T04:01:08.891Z"
+    },
+    {
+      "tweetId": "2133397136238854607",
+      "slot": "unplanned",
+      "format": "casual_chat",
+      "postedAt": "2026-12-17T03:01:28.670Z"
     }
   ],
   "fxTrendCache": {
