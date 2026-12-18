@@ -21,8 +21,8 @@
       "totalImpressions": 1770
     },
     "780": {
-      "trials": 67,
-      "totalImpressions": 5005
+      "trials": 68,
+      "totalImpressions": 5148
     },
     "1140": {
       "trials": 33,
@@ -39,8 +39,8 @@
       "totalImpressions": 1899
     },
     "listicle": {
-      "trials": 48,
-      "totalImpressions": 4775
+      "trials": 49,
+      "totalImpressions": 4918
     },
     "casual_chat": {
       "trials": 13,
@@ -78,12 +78,6 @@
     "postedSlots": []
   },
   "pendingMetrics": [
-    {
-      "tweetId": "2133412187485995084",
-      "slot": 780,
-      "format": "listicle",
-      "postedAt": "2026-12-17T04:01:17.226Z"
-    },
     {
       "tweetId": "2133759459608625278",
       "slot": "unplanned",
