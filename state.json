@@ -8,8 +8,8 @@
   ],
   "lastVideoId": "ed2ffIcL8yI",
   "dailyPostCount": {
-    "date": "2026-12-19",
-    "count": 3
+    "date": "2026-12-20",
+    "count": 0
   },
   "slotStats": {
     "10": {
@@ -71,15 +71,12 @@
     "question_hook"
   ],
   "todaysPlan": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "slots": [
       450,
       1140
     ],
-    "postedSlots": [
-      450,
-      1140
-    ]
+    "postedSlots": []
   },
   "pendingMetrics": [
     {
