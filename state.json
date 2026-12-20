@@ -29,8 +29,8 @@
       "totalImpressions": 1999
     },
     "unplanned": {
-      "trials": 27,
-      "totalImpressions": 2566
+      "trials": 28,
+      "totalImpressions": 2630
     }
   },
   "formatStats": {
@@ -59,8 +59,8 @@
       "totalImpressions": 305
     },
     "surprising_fact": {
-      "trials": 17,
-      "totalImpressions": 1532
+      "trials": 18,
+      "totalImpressions": 1596
     }
   },
   "recentFormats": [
@@ -79,12 +79,6 @@
     "postedSlots": []
   },
   "pendingMetrics": [
-    {
-      "tweetId": "2134121970442940909",
-      "slot": "unplanned",
-      "format": "surprising_fact",
-      "postedAt": "2026-12-19T03:01:42.604Z"
-    },
     {
       "tweetId": "2134227563492815137",
       "slot": 1140,
