@@ -1,15 +1,15 @@
 {
   "recentCategories": [
     "video_announcement",
-    "video_announcement",
     "fx_basics",
     "video_announcement",
-    "video_recap"
+    "video_recap",
+    "video_announcement"
   ],
-  "lastVideoId": "63D2MZUZDxY",
+  "lastVideoId": "rGkf0NsjY9U",
   "dailyPostCount": {
     "date": "2026-12-26",
-    "count": 1
+    "count": 2
   },
   "slotStats": {
     "10": {
@@ -64,11 +64,11 @@
     }
   },
   "recentFormats": [
-    "surprising_fact",
     "listicle",
     "story_lead",
     "direct_tip",
-    "casual_chat"
+    "casual_chat",
+    "listicle"
   ],
   "todaysPlan": {
     "date": "2026-12-26",
@@ -77,7 +77,8 @@
       1140
     ],
     "postedSlots": [
-      450
+      450,
+      1140
     ]
   },
   "pendingMetrics": [
@@ -92,6 +93,12 @@
       "slot": 450,
       "format": "casual_chat",
       "postedAt": "2026-12-25T22:31:21.319Z"
+    },
+    {
+      "tweetId": "2136764265155739814",
+      "slot": 1140,
+      "format": "listicle",
+      "postedAt": "2026-12-26T10:01:14.757Z"
     }
   ],
   "fxTrendCache": {
