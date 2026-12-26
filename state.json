@@ -29,8 +29,8 @@
       "totalImpressions": 2058
     },
     "unplanned": {
-      "trials": 32,
-      "totalImpressions": 2832
+      "trials": 33,
+      "totalImpressions": 2870
     }
   },
   "formatStats": {
@@ -51,8 +51,8 @@
       "totalImpressions": 1667
     },
     "direct_tip": {
-      "trials": 14,
-      "totalImpressions": 610
+      "trials": 15,
+      "totalImpressions": 648
     },
     "punchline": {
       "trials": 8,
@@ -86,12 +86,6 @@
       "slot": 780,
       "format": "listicle",
       "postedAt": "2026-12-24T04:01:33.762Z"
-    },
-    {
-      "tweetId": "2136333890285637767",
-      "slot": "unplanned",
-      "format": "direct_tip",
-      "postedAt": "2026-12-25T05:31:05.401Z"
     },
     {
       "tweetId": "2136590648514097619",
