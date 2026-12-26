@@ -21,8 +21,8 @@
       "totalImpressions": 1999
     },
     "780": {
-      "trials": 72,
-      "totalImpressions": 5235
+      "trials": 73,
+      "totalImpressions": 5267
     },
     "1140": {
       "trials": 35,
@@ -47,8 +47,8 @@
       "totalImpressions": 719
     },
     "story_lead": {
-      "trials": 31,
-      "totalImpressions": 1635
+      "trials": 32,
+      "totalImpressions": 1667
     },
     "direct_tip": {
       "trials": 14,
@@ -86,12 +86,6 @@
       "slot": 780,
       "format": "listicle",
       "postedAt": "2026-12-24T04:01:33.762Z"
-    },
-    {
-      "tweetId": "2136311316319187348",
-      "slot": 780,
-      "format": "story_lead",
-      "postedAt": "2026-12-25T04:01:23.308Z"
     },
     {
       "tweetId": "2136333890285637767",
