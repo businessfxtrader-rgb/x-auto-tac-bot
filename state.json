@@ -77,14 +77,7 @@
     ],
     "postedSlots": []
   },
-  "pendingMetrics": [
-    {
-      "tweetId": "2135948972162457713",
-      "slot": 780,
-      "format": "listicle",
-      "postedAt": "2026-12-24T04:01:33.762Z"
-    }
-  ],
+  "pendingMetrics": [],
   "fxTrendCache": {
     "date": "2026-12-25",
     "examples": [
